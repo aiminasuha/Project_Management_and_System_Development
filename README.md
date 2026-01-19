@@ -1,1 +1,8 @@
-# Project_Management_and_System_Development
+# 📝 Academic Writing on Industry Talk
+## Project Management and System Development: Bridging Academic Learning and Industry Practice
+I am grateful for the opportunity to attend an insightful industry talk about "Project Management and System Development," featuring Ts. Abdul Alim Abdul Muttalib , Head of Technology and Innovation at Serunai Commerce Sdn Bhd. This industry talk has strengthened my understanding that success in computer science over the next four years requires not only technical skills but also strong project management skills, effective planning, and the ability to work collaboratively in a team. 
+
+He emphasized the importance of planning using his principle, “fail to plan is planning to fail,” explaining that many real-world projects fail not due to poor coding, but because of inadequate planning, unclear objectives, and weak team coordination. He also exposed us on the challenges of adapting to the working environment, showing the significant differences between university learning and industry practices, particularly in terms of workload, responsibility, and deployment expectations. He highlighted that professionals in computer science rarely work alone, as system development typically involves teamwork, requiring strong coordination and communication skills supported by structured project management systems. Through real-life analogies, he effectively explained the Software Development Life Cycle (SDLC), making complex industry practices more relatable and understandable. By applying these principles and maintaining a disciplined approach to learning and system development, I am better prepared to develop practical, industry-relevant skills that will contribute to my long-term success in the field of computer science.
+
+📄 Academic Writing (PDF):  
+[academic writing report]()
